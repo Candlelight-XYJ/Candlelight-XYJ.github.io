@@ -8,7 +8,7 @@ academia: true
 ## Short bio
 Hi! I'm Yujia.
 
-I am a postdoctoral researcher at the Institute for [AI Industry Research (AIR), Tsinghua University](https://air.tsinghua.edu.cn/en/). I am also a co-founder of DeepAutonomy, where we are building AI-native systems for autonomous laboratories and scientific discovery.
+I am a postdoctoral researcher at the Institute for AI Industry Research (AIR), Tsinghua University. I am also a co-founder of DeepAutonomy, where we are building AI-native systems for autonomous laboratories and scientific discovery.
 
 My research interests lie at the intersection of artificial intelligence and biology, with a particular focus on predictive modeling of biological systems, foundation models for science, and closed-loop scientific discovery.
 
