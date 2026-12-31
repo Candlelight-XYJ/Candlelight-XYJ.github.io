@@ -8,13 +8,13 @@ academia: true
 ## Short bio
 Hi! I'm Yujia.
 
-I am a postdoctoral researcher at the Institute for AI Industry Research (AIR), Tsinghua University. I am also a co-founder of DeepAutonomy, where we are building AI-native systems for autonomous laboratories and scientific discovery.
+I am a postdoctoral researcher at the Institute for [AI Industry Research (AIR), Tsinghua University](https://air.tsinghua.edu.cn/en/). I am also a co-founder of DeepAutonomy, where we are building AI-native systems for autonomous laboratories and scientific discovery.
 
 My research interests lie at the intersection of artificial intelligence and biology, with a particular focus on predictive modeling of biological systems, foundation models for science, and closed-loop scientific discovery.
 
-I received my Ph.D. from the School of Life Sciences, Tsinghua University (December 2026). Prior to that, I earned a master’s degree from the Institute of Zoology, Chinese Academy of Sciences (July 2021), and a bachelor’s degree from the School of Informatics, Huazhong Agricultural University (July 2018).
-
 Previously, I conducted industrial research at P&G, BeOne Medicines, and DP Technology.
+
+I received my Ph.D. from the School of Life Sciences, Tsinghua University (December 2026). Prior to that, I earned a master’s degree from the Institute of Zoology, Chinese Academy of Sciences (July 2021), and a bachelor’s degree from the School of Informatics, Huazhong Agricultural University (July 2018).
 
 Outside of programming, I enjoy travelling. You can find some of my favorite moments on my [`Gallery`](/gallery/) page. I also write notes about bioinformatics and my life (these notes are written in Chinese) on [**my CSDN technical blog**](https://blog.csdn.net/Candle_light) in spare time since 2016.
 

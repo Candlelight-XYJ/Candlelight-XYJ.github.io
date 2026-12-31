@@ -3,7 +3,7 @@ favicon: /img/favicon.png
 avatar: /img/profile.jpg
 # if author sets in hexo_config, this string doesn't work
 author: 'Yujia Xiang'
-author_bio: 'Postdoctoral researcher at Tsinghua AIR'
+author_bio: 'Researcher in AI for Biology'
 
 since: 2020
 
