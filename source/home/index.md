@@ -1,31 +1,29 @@
 ---
 title: ""
-date: 2026-06-20 22:35:22
+date: 2026-12-31 12:35:22
 tags:
 academia: true
 ---
 
 ## Short bio
-Hi! This is Yujia Xiang.
+Hi! I'm Yujia.
 
-I am a Ph.D Candidate at Tsinghua University, working at the intersection of AI and biology.
+I am a postdoctoral researcher at the Institute for AI Industry Research (AIR), Tsinghua University. I am also a co-founder of DeepAutonomy, where we are building AI-native systems for autonomous laboratories and scientific discovery.
 
-My research focuses on developing interpretable and reliable models to understand cellular dynamics, perturbation responses and gene regulatory mechanisms. I have also interned at **P&G** and **BeOne Medicines**, working on problems across AI research, biomedicine, and real-world applications.
+My research interests lie at the intersection of artificial intelligence and biology, with a particular focus on predictive modeling of biological systems, foundation models for science, and closed-loop scientific discovery.
 
-Outside of programming, I enjoy travelling (You could see these photos in the [`Gallery`](/gallery/) page). I also write notes about bioinformatics and my life (these notes are written in Chinese) on [**my CSDN technical blog**](https://blog.csdn.net/Candle_light) in spare time since 2016.
+I received my Ph.D. from the School of Life Sciences, Tsinghua University (December 2026). Prior to that, I earned a master’s degree from the Institute of Zoology, Chinese Academy of Sciences (July 2021), and a bachelor’s degree from the School of Informatics, Huazhong Agricultural University (July 2018).
 
+Previously, I conducted industrial research at P&G, BeOne Medicines, and DP Technology.
 
-## Education
+Outside of programming, I enjoy travelling. You can find some of my favorite moments on my [`Gallery`](/gallery/) page. I also write notes about bioinformatics and my life (these notes are written in Chinese) on [**my CSDN technical blog**](https://blog.csdn.net/Candle_light) in spare time since 2016.
 
-+ Sep.2022-present, Ph.D Candidate, Tsinghua University, Beijing, China.
-    + **Major**: Bioinformatics
-    + **Honors**: First-Class Scholarship of Tsinghua University (2026, 清华大学综合优秀一等奖学金)
+## News
+- Dec. 2026 🎓 — I received my Ph.D. from Tsinghua University, bringing my 12-year journey from undergraduate to doctoral studies to a close.
+- 2026 ✍️ — My CSDN blog turned 10 this year. A little time capsule of my early days in bioinformatics.
 
-+ Sep.2018-July.2021, Master Degree, Institute of Zoology, Chinese Academy of Sciences (IOZ, CAS), Beijing, China.
-    + **Major**: Bio-engineering (Research direction: Bioinformatics)
-    + **Honors**: Excellent Graduate in Beijing (2021, 北京市优秀毕业生, Top 1%); Excellent Graduate in Chinese Academy of Sciences (2021, 中国科学院大学优秀毕业生); National Scholarship for Graduate Students, Chinese Academy of Sciences (2020, 研究生国家奖学金, 1/148);
-
-+ Sep.2014-July.2018, Bachelor, School of Informatics, Huazhong Agricultural University, Wuhan, China.
-    + **Major**: Bioinformatics
-    + **Bachelor Thesis**: Bayesian Network algorithm optimization and its application in Maize omics data
-
+## Honors & Awards
+- 2026 — First-Class Scholarship, Tsinghua University（清华大学综合优秀一等奖学金）
+- 2021 — Outstanding Graduate of Beijing（北京市优秀毕业生）
+- 2021 — Outstanding Graduate, University of Chinese Academy of Sciences（中国科学院大学优秀毕业生）
+- 2020 — National Scholarship for Graduate Students（研究生国家奖学金）
